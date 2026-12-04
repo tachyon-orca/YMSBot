@@ -9402,11 +9402,11 @@
       "Quince Tree of the Sun"
     ]
   },
-  "tt5992200": {
+  "tt1894544": {
     "review_date": "2019-04-11",
-    "title": "Víctor Erice – Abbas Kiarostami: Correspondences",
-    "release_date": "2007-05-05",
-    "original_title": "Víctor Erice – Abbas Kiarostami: Correspondencias",
+    "title": "Sea-Mail",
+    "release_date": "2007-05-10",
+    "original_title": "Sea-Mail",
     "alt_titles": []
   },
   "tt0087759": {
@@ -16154,12 +16154,15 @@
     "original_title": "Waiting for Kiarostami",
     "alt_titles": []
   },
-  "tt9042288": {
+  "tt0830889": {
     "review_date": "2021-02-27",
-    "title": "Persian Carpet",
-    "release_date": "2007-05-21",
-    "original_title": "فرش ایرانی",
-    "alt_titles": []
+    "title": "Is There a Place to Approach?",
+    "release_date": "2006-06-01",
+    "original_title": "کجاست جای رسیدن؟",
+    "alt_titles": [
+      "Rug",
+      "Is There a Place to Approach?"
+    ]
   },
   "tt0857292": {
     "review_date": "2021-02-27",
@@ -27496,13 +27499,6 @@
     "original_title": "Lektionen in Finsternis",
     "alt_titles": []
   },
-  "tt24146896": {
-    "review_date": "2023-11-27",
-    "title": "Rotting in the Sun",
-    "release_date": "2023-09-08",
-    "original_title": "Rotting in the Sun",
-    "alt_titles": []
-  },
   "tt0200849": {
     "review_date": "2023-11-27",
     "title": "My Best Fiend",
@@ -30868,15 +30864,6 @@
     "original_title": "Catch Me If You Can",
     "alt_titles": []
   },
-  "tt0073195": {
-    "review_date": "2024-12-29",
-    "title": "Jaws",
-    "release_date": "1975-06-20",
-    "original_title": "Jaws",
-    "alt_titles": [
-      "Stillness in the Water"
-    ]
-  },
   "tt28443655": {
     "review_date": "2024-12-29",
     "title": "Death of a Unicorn",
@@ -32255,13 +32242,6 @@
     "title": "Angel",
     "release_date": "2018-09-19",
     "original_title": "Un Ange",
-    "alt_titles": []
-  },
-  "tt36408401": {
-    "review_date": "2025-06-02",
-    "title": "The Continuing Adventures of Cliff Booth",
-    "release_date": "2026-07-22",
-    "original_title": "The Continuing Adventures of Cliff Booth",
     "alt_titles": []
   },
   "tt33143563": {
@@ -34891,13 +34871,6 @@
       "El stand de los besos"
     ]
   },
-  "tt6096418": {
-    "review_date": "2026-03-28",
-    "title": "Black Mamba",
-    "release_date": "2016-06-16",
-    "original_title": "Black Mamba",
-    "alt_titles": []
-  },
   "tt35050741": {
     "review_date": "2026-04-01",
     "title": "LOL: Last One Laughing UK",
@@ -35406,13 +35379,6 @@
     "title": "Reflections of Evil",
     "release_date": "2002-03-22",
     "original_title": "Reflections of Evil",
-    "alt_titles": []
-  },
-  "tt38058097": {
-    "review_date": "2026-05-22",
-    "title": "Club Kid",
-    "release_date": "2026-05-15",
-    "original_title": "Club Kid",
     "alt_titles": []
   },
   "tt28551050": {
@@ -36749,13 +36715,6 @@
     "original_title": "Contact",
     "alt_titles": []
   },
-  "tt44766123": {
-    "review_date": "2026-09-25",
-    "title": "NAZA",
-    "release_date": "2026-09-25",
-    "original_title": "NAZA",
-    "alt_titles": []
-  },
   "tt1295053": {
     "review_date": "2026-09-25",
     "title": "AM1200",
@@ -37030,6 +36989,173 @@
     "title": "All of a Sudden",
     "release_date": "2026-06-19",
     "original_title": "急に具合が悪くなる",
+    "alt_titles": []
+  },
+  "tt24132732": {
+    "review_date": "2026-11-06",
+    "title": "The Deepest Breath",
+    "release_date": "2023-01-21",
+    "original_title": "The Deepest Breath",
+    "alt_titles": []
+  },
+  "tt12886854": {
+    "review_date": "2026-11-07",
+    "title": "The Peacemakers",
+    "release_date": "2020-08-10",
+    "original_title": "The Peacemakers",
+    "alt_titles": []
+  },
+  "tt2740892": {
+    "review_date": "2026-11-07",
+    "title": "Women's Playground",
+    "release_date": "2013-01-25",
+    "original_title": "Women's Playground",
+    "alt_titles": []
+  },
+  "tt2050526": {
+    "review_date": "2026-11-07",
+    "title": "Girls, Girls, Girls",
+    "release_date": "2011-01-01",
+    "original_title": "Girls, Girls, Girls",
+    "alt_titles": []
+  },
+  "tt2301380": {
+    "review_date": "2026-11-07",
+    "title": "Secret Beach Party",
+    "release_date": "2011-01-01",
+    "original_title": "Secret Beach Party",
+    "alt_titles": []
+  },
+  "tt1880410": {
+    "review_date": "2026-11-07",
+    "title": "X-Scape",
+    "release_date": "2011-01-10",
+    "original_title": "X-Scape",
+    "alt_titles": []
+  },
+  "tt2050612": {
+    "review_date": "2026-11-07"
+  },
+  "tt2758224": {
+    "review_date": "2026-11-07"
+  },
+  "tt27706987": {
+    "review_date": "2026-11-07",
+    "title": "Lords of War",
+    "release_date": "2027-01-13",
+    "original_title": "Lords of War",
+    "alt_titles": [
+      "Lord of War 2"
+    ]
+  },
+  "tt0044958": {
+    "review_date": "2026-11-12",
+    "title": "Neighbours",
+    "release_date": "1952-01-01",
+    "original_title": "Neighbours",
+    "alt_titles": []
+  },
+  "tt19064024": {
+    "review_date": "2026-11-13",
+    "title": "Complicated",
+    "release_date": "2025-02-20",
+    "original_title": "Complicated",
+    "alt_titles": []
+  },
+  "tt2674362": {
+    "review_date": "2026-11-13"
+  },
+  "tt0139776": {
+    "review_date": "2026-11-14",
+    "title": "Fishing with John",
+    "release_date": "1991-11-20",
+    "original_title": "Fishing with John",
+    "alt_titles": []
+  },
+  "tt47021035": {
+    "review_date": "2026-11-16",
+    "title": "Cunk on Cinema",
+    "release_date": "2026-11-12",
+    "original_title": "Cunk on Cinema",
+    "alt_titles": [
+      "Internal Cumbustion 1",
+      "Internal Cumbustion #1",
+      "Internal Cumbustion Cream Pies"
+    ]
+  },
+  "tt39151384": {
+    "review_date": "2026-11-19",
+    "title": "The Screener",
+    "release_date": "2026-01-23",
+    "original_title": "The Screener",
+    "alt_titles": []
+  },
+  "tt35621542": {
+    "review_date": "2026-11-26",
+    "title": "Remain",
+    "release_date": "2027-02-03",
+    "original_title": "Remain",
+    "alt_titles": []
+  },
+  "tt22525332": {
+    "review_date": "2026-11-26"
+  },
+  "tt0385586": {
+    "review_date": "2026-12-01",
+    "title": "Cat Soup",
+    "release_date": "2001-02-21",
+    "original_title": "ねこぢる草",
+    "alt_titles": [
+      "Cat Soup"
+    ]
+  },
+  "tt37898746": {
+    "review_date": "2026-12-02",
+    "title": "Mineshaft: The Cruising Murders",
+    "release_date": "2026-06-06",
+    "original_title": "Mineshaft: The Cruising Murders",
+    "alt_titles": []
+  },
+  "tt39150008": {
+    "review_date": "2026-12-02",
+    "title": "Barbara Forever",
+    "release_date": "2026-09-04",
+    "original_title": "Barbara Forever",
+    "alt_titles": []
+  },
+  "tt13152476": {
+    "review_date": "2026-12-02",
+    "title": "Untitled James Bond Film",
+    "release_date": "",
+    "original_title": "Untitled James Bond Film",
+    "alt_titles": []
+  },
+  "tt31887822": {
+    "review_date": "2026-12-02",
+    "title": "Nuclear War: A Scenario",
+    "release_date": "",
+    "original_title": "Nuclear War: A Scenario",
+    "alt_titles": []
+  },
+  "tt23778542": {
+    "review_date": "2026-12-04",
+    "title": "My First Film",
+    "release_date": "2024-08-30",
+    "original_title": "My First Film",
+    "alt_titles": []
+  },
+  "tt27553113": {
+    "review_date": "2026-12-04",
+    "title": "Dogleg",
+    "release_date": "2023-04-13",
+    "original_title": "Dogleg",
+    "alt_titles": []
+  },
+  "tt5721714": {
+    "review_date": "2026-12-04",
+    "title": "Fraud",
+    "release_date": "2016-05-01",
+    "original_title": "Fraud",
     "alt_titles": []
   }
 }
