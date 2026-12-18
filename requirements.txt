@@ -1353,8 +1353,9 @@ termcolor==3.3.0 \
 tqdm==4.70.1 \
     --hash=sha256:c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73
     # via -r requirements.in
-twitchio==3.3.2 \
-    --hash=sha256:73de8d3e3cff0df6c134207188978bd4433dce7c5740676d99a5504be46caf5e
+twitchio==3.3.3 \
+    --hash=sha256:5f0b5f6ffba3f7d6894c7439ef7fde2aeb8280d47a4b62f3c8e2d9ba929be6db \
+    --hash=sha256:9c32aacb27c72879d2dc842cc07e23b0edf87db899bedbf9dfa38ff704fa9a5c
     # via -r requirements.in
 typeguard==4.6.0 \
     --hash=sha256:79878165bb86f2cf5d41d159a0ff1792a796cf496882d2fe1b1c6c7049b9cdd7
@@ -1365,14 +1366,15 @@ typing-extensions==4.16.0 \
 tzdata==2026.5 \
     --hash=sha256:b683bd1b6659ddcd810ff02ad09ba821d4bf1065072805063eb35c49617905ac
     # via python-dateutil
-urllib3==2.8.0 \
-    --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3
+urllib3==2.8.1 \
+    --hash=sha256:12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435 \
+    --hash=sha256:e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95
     # via
     #   -r requirements.in
     #   requests
-uvicorn==0.56.0 \
-    --hash=sha256:060a22a20146effda0dc29a84b500504a5645f357b796f2e53c075b39c3ca440 \
-    --hash=sha256:978b4f27e7959078085df9213cc290aa1e3eb03de47dbee9dc3522dbd861827d
+uvicorn==0.57.0 \
+    --hash=sha256:b43db6f4fd31710c256e4f026f06c04a3a299e41941894a5ceba3b96c137e374 \
+    --hash=sha256:f5e31b22f98a13f276241bfc971f639e6fc97b7e34019d9056f99e9eeac3f276
     # via
     #   -r requirements.in
     #   twitchio
