@@ -3,4 +3,4 @@ fire>=0.7.1,<0.8
 python-dotenv>=1.2.4,<2
 requests>=2.34.2,<3
 tqdm>=4.70.1,<5
-urllib3>=2.8.0,<3
+urllib3>=2.8.1,<3
