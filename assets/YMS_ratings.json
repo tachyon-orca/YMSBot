@@ -34644,5 +34644,60 @@
     "original_title": "Black Mamba",
     "alt_titles": [],
     "rating": "10"
+  },
+  "tt0091419": {
+    "review_date": "2026-12-21",
+    "title": "Little Shop of Horrors",
+    "release_date": "1986-12-19",
+    "original_title": "Little Shop of Horrors",
+    "alt_titles": [
+      "Little Shop of Horrors: The Director's Cut"
+    ],
+    "rating": "8"
+  },
+  "tt21357150": {
+    "review_date": "2026-12-19",
+    "title": "Avengers: Doomsday",
+    "release_date": "2026-12-15",
+    "original_title": "Avengers: Doomsday",
+    "alt_titles": [
+      "Marvel Studios' Avengers: The Kang Dynasty",
+      "Avengers: The Kang Dynasty",
+      "Avengers 5",
+      "Marvel Studios' Avengers: Doomsday"
+    ],
+    "rating": "2"
+  },
+  "tt31378509": {
+    "review_date": "2026-12-15",
+    "title": "Dune: Part Three",
+    "release_date": "2026-12-15",
+    "original_title": "Dune: Part Three",
+    "alt_titles": [
+      "Dune 3",
+      "Dune: Part 3"
+    ],
+    "rating": "6"
+  },
+  "tt0080827": {
+    "review_date": "2026-12-10",
+    "title": "Encounters of the Spooky Kind",
+    "release_date": "1980-12-24",
+    "original_title": "鬼打鬼",
+    "alt_titles": [
+      "Ghost Against Ghost",
+      "Close Encounters of the Spooky Kind",
+      "Spooky Encounters",
+      "Encounters of the Spooky Kind"
+    ],
+    "rating": "8"
+  },
+  "tt6748030": {
+    "review_date": "2026-12-07",
+    "title": "Lake Michigan Monster",
+    "release_date": "2018-10-24",
+    "original_title": "Lake Michigan Monster",
+    "alt_titles": [],
+    "rating": "7"
   }
 }
